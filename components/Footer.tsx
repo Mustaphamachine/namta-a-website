@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { services } from '../data/services';
 
 const Footer = () => {
   return (
@@ -35,7 +36,7 @@ const Footer = () => {
                 <svg className="w-5 h-5 text-electric-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                 </svg>
-                <span className="text-slate-300">info@namtaai.com</span>
+                <span className="text-slate-300">info@namta.tech</span>
               </div>
               <div className="flex items-center space-x-3">
                 <svg className="w-5 h-5 text-electric-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -97,21 +98,16 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold text-white mb-4">Services</h3>
             <ul className="space-y-2">
-              <li>
-                <span className="text-slate-300">Process Automation</span>
-              </li>
-              <li>
-                <span className="text-slate-300">AI Chatbots</span>
-              </li>
-              <li>
-                <span className="text-slate-300">Data Insights</span>
-              </li>
-              <li>
-                <span className="text-slate-300">Website Creation</span>
-              </li>
-              <li>
-                <span className="text-slate-300">Custom AI Agents</span>
-              </li>
+              {services.map((service) => (
+                <li key={service.title}>
+                  <Link
+                    href="/services"
+                    className="text-slate-300 hover:text-electric-blue transition-colors duration-300"
+                  >
+                    {service.title}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

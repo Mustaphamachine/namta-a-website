@@ -148,7 +148,7 @@ const Contact: React.FC = () => {
                     </div>
                     <div>
                       <h3 className="text-lg font-semibold text-gray-800 mb-1">Email</h3>
-                      <p className="text-gray-600">info@namtaai.com</p>
+                      <p className="text-gray-600">info@namta.tech</p>
                     </div>
                   </div>
 

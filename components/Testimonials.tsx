@@ -35,46 +35,46 @@ const TestimonialCard: React.FC<TestimonialProps> = ({ name, company, role, cont
 const Testimonials = () => {
   const testimonials = [
     {
-      name: "Sarah Johnson",
+      name: "Chukwuemeka Okonkwo",
       company: "TechFlow Solutions",
       role: "CEO",
       content: "Namta AI transformed our customer service with their intelligent chatbot. Response times improved by 80% and customer satisfaction skyrocketed. Their AI solutions are game-changing!",
-      avatar: "SJ"
+      avatar: "CO"
     },
     {
-      name: "Michael Chen",
+      name: "Sarah Mitchell",
       company: "DataDrive Inc",
       role: "CTO",
       content: "The data insights platform from Namta AI helped us identify patterns we never knew existed. Our decision-making process is now data-driven and incredibly accurate.",
-      avatar: "MC"
+      avatar: "SM"
     },
     {
-      name: "Emily Rodriguez",
+      name: "Olamide Adeyemi",
       company: "GrowthCorp",
       role: "Operations Director",
       content: "Their process automation solutions saved us 15 hours per week. The AI agents handle repetitive tasks flawlessly, allowing our team to focus on strategic initiatives.",
-      avatar: "ER"
+      avatar: "OA"
     },
     {
-      name: "David Thompson",
+      name: "James Thompson",
       company: "InnovateLab",
       role: "Founder",
       content: "Namta AI built us a stunning website that converts visitors into customers. The AI-powered design recommendations were spot-on, and our online presence has never been stronger.",
-      avatar: "DT"
+      avatar: "JT"
     },
     {
-      name: "Lisa Wang",
+      name: "Ngozi Eze",
       company: "ScaleUp Ventures",
       role: "VP of Technology",
       content: "The custom AI agents Namta AI developed for us are incredibly sophisticated. They understand our business context and provide personalized solutions that drive real results.",
-      avatar: "LW"
+      avatar: "NE"
     },
     {
-      name: "James Mitchell",
+      name: "Emily Rodriguez",
       company: "FutureTech",
       role: "Head of Innovation",
       content: "Working with Namta AI has been transformative. Their AI solutions are not just technically excellent but also perfectly aligned with our business goals. Highly recommended!",
-      avatar: "JM"
+      avatar: "ER"
     }
   ];
 
